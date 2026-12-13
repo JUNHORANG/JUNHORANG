@@ -69,20 +69,19 @@
   </tr>
   <tr>
     <td align="center">
-      <h3><a href="https://github.com/likelion-backendschool-9th/REMAKE">REMAKE · 리메이크</a></h3>
-      PO · Design · Fullstack
+      <b><a href="https://github.com/likelion-backendschool-9th/REMAKE">REMAKE · 리메이크</a></b><br />
+      AI 레시피·식단표로 식재료 낭비를 줄이는 냉장고 관리 서비스
     </td>
     <td align="center">
-      <!-- showmoa: 제목 · 역할 -->
+      <!-- showmoa: 서비스 이름 · 소개 -->
     </td>
   </tr>
   <tr>
     <td align="center">
-      <h4>AI 레시피·식단표로 식재료 낭비를 줄이는 냉장고 관리 서비스</h4>
-      <b>담당</b> · 소셜 로그인 · 구독 결제 · 이벤트 수집 · Figma 디자인 시스템
+      <b>담당</b> · 기획 · 디자인 · 프론트 리드 · 풀스택 개발
     </td>
     <td align="center">
-      <!-- showmoa: 한 줄 소개 · 담당 -->
+      <!-- showmoa: 담당 -->
     </td>
   </tr>
   <tr>
@@ -93,9 +92,6 @@
       <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
     </td>
     <td align="center">
       <!-- showmoa: 기술 스택 배지 -->
