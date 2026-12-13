@@ -60,37 +60,57 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/likelion-backendschool-9th/REMAKE">
-        <img src="./assets/remake-og.jpg" width="100%" alt="REMAKE 대표 이미지" />
-      </a>
-      <h3><a href="https://github.com/likelion-backendschool-9th/REMAKE">REMAKE · 리메이크</a></h3>
-      <p>2026.11 ~ 12 · 7인 팀 · 풀스택 · PO · 디자인</p>
-      <p>영수증 OCR로 식재료를 등록하고, 보유 재료 기반 AI 레시피·주간 식단표·소비기한 알림으로 식재료 낭비를 줄이는 AI 냉장고 관리 PWA</p>
-      <p><b>담당</b> 소셜 로그인(카카오·네이버·구글) · 토스페이먼츠 구독 결제 · 이벤트 수집 API·공통 EventTracker · 프론트엔드 리드 · Figma 디자인 시스템 · 기획 문서</p>
-      <p>
-        버린 재료 화면 분할 렌더링: TBT 2,474ms → 322ms (87%↓)<br />
-        공통 레이아웃 지연 로딩: 장바구니 TBT 800ms → 495ms (38%↓)
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-      </p>
-      <p>
-        <a href="https://github.com/likelion-backendschool-9th/REMAKE">GitHub ↗</a> ·
-        <a href="https://remake.newlecture.com">서비스 ↗</a> ·
-        <a href="https://www.figma.com/design/etTm84sh4aA60z6BmOwM3i/REMAKE">Figma ↗</a>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://github.com/likelion-backendschool-9th/REMAKE"><img src="./assets/remake-og.jpg" width="100%" alt="REMAKE 대표 이미지" /></a>
     </td>
-    <td width="50%" valign="top">
-      <!-- showmoa -->
+    <td width="50%" align="center">
+      <!-- showmoa: 대표 이미지 -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3><a href="https://github.com/likelion-backendschool-9th/REMAKE">REMAKE · 리메이크</a></h3>
+      PO · Design · Fullstack
+    </td>
+    <td align="center">
+      <!-- showmoa: 제목 · 역할 -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h4>AI 레시피·식단표로 식재료 낭비를 줄이는 냉장고 관리 서비스</h4>
+      <b>담당</b> · 소셜 로그인 · 구독 결제 · 이벤트 수집 · Figma 디자인 시스템
+    </td>
+    <td align="center">
+      <!-- showmoa: 한 줄 소개 · 담당 -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+    </td>
+    <td align="center">
+      <!-- showmoa: 기술 스택 배지 -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/likelion-backendschool-9th/REMAKE">GitHub ↗</a> ·
+      <a href="https://remake.newlecture.com">서비스 ↗</a> ·
+      <a href="https://www.figma.com/design/etTm84sh4aA60z6BmOwM3i/REMAKE">Figma ↗</a>
+      <!-- 포트폴리오 링크 자리: 주소가 생기면 위 Figma 줄 끝에 " ·" 를 붙이고 아래 줄의 주석을 풀어 href를 채우기 -->
+      <!-- <a href="포트폴리오 주소">포트폴리오 ↗</a> -->
+    </td>
+    <td align="center">
+      <!-- showmoa: 링크 -->
     </td>
   </tr>
 </table>
