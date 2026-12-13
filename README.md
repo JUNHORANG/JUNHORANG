@@ -55,3 +55,42 @@
     </td>
   </tr>
 </table>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/likelion-backendschool-9th/REMAKE">
+        <img src="./assets/remake-og.jpg" width="100%" alt="REMAKE 대표 이미지" />
+      </a>
+      <h3><a href="https://github.com/likelion-backendschool-9th/REMAKE">REMAKE · 리메이크</a></h3>
+      <p>2026.11 ~ 12 · 7인 팀 · 풀스택 · PO · 디자인</p>
+      <p>영수증 OCR로 식재료를 등록하고, 보유 재료 기반 AI 레시피·주간 식단표·소비기한 알림으로 식재료 낭비를 줄이는 AI 냉장고 관리 PWA</p>
+      <p><b>담당</b> 소셜 로그인(카카오·네이버·구글) · 토스페이먼츠 구독 결제 · 이벤트 수집 API·공통 EventTracker · 프론트엔드 리드 · Figma 디자인 시스템 · 기획 문서</p>
+      <p>
+        버린 재료 화면 분할 렌더링: TBT 2,474ms → 322ms (87%↓)<br />
+        공통 레이아웃 지연 로딩: 장바구니 TBT 800ms → 495ms (38%↓)
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/likelion-backendschool-9th/REMAKE">GitHub ↗</a> ·
+        <a href="https://remake.newlecture.com">서비스 ↗</a> ·
+        <a href="https://www.figma.com/design/etTm84sh4aA60z6BmOwM3i/REMAKE">Figma ↗</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <!-- showmoa -->
+    </td>
+  </tr>
+</table>
