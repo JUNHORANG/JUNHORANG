@@ -74,7 +74,7 @@
     </td>
     <td align="center">
       <b><a href="https://github.com/JUNHORANG/showmoa">show moa · 쇼모아</a></b><br />
-      흩어진 공연 정보를 한 곳에 모아 찜하고 캘린더로 관리하는 공연 탐색 모바일 웹앱
+      공연 정보를 한 곳에 모아 관리하는 공연 탐색 서비스
     </td>
   </tr>
   <tr>
