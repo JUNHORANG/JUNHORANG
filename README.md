@@ -56,7 +56,7 @@
   </tr>
 </table>
 
-## Projects
+## 프로젝트
 
 <table>
   <tr>
