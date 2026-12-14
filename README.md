@@ -115,8 +115,9 @@
       <!-- <a href="포트폴리오 주소">포트폴리오 ↗</a> -->
     </td>
     <td align="center">
-      <a href="https://github.com/JUNHORANG/showmoa">GitHub ↗</a>
-      <!-- 서비스·Figma 링크 자리: 주소가 생기면 위 줄 끝에 " ·" 를 붙이고 추가 -->
+      <a href="https://github.com/JUNHORANG/showmoa">GitHub ↗</a> ·
+      <a href="https://showmoa.vercel.app">서비스 ↗</a> ·
+      <a href="https://www.figma.com/design/m07afG5XMrkI8CG18XoSXC/show-moa">Figma ↗</a>
     </td>
   </tr>
 </table>
