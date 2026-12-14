@@ -64,7 +64,7 @@
       <a href="https://github.com/likelion-backendschool-9th/REMAKE"><img src="./assets/remake-og.jpg" width="100%" alt="REMAKE 대표 이미지" /></a>
     </td>
     <td width="50%" align="center">
-      <!-- showmoa: 대표 이미지 -->
+      <a href="https://github.com/JUNHORANG/showmoa"><img src="./assets/showmoa-og.jpg" width="100%" alt="show moa 대표 이미지" /></a>
     </td>
   </tr>
   <tr>
@@ -73,7 +73,8 @@
       AI 레시피·식단표로 식재료 낭비를 줄이는 냉장고 관리 서비스
     </td>
     <td align="center">
-      <!-- showmoa: 서비스 이름 · 소개 -->
+      <b><a href="https://github.com/JUNHORANG/showmoa">show moa · 쇼모아</a></b><br />
+      흩어진 공연 정보를 한 곳에 모아 찜하고 캘린더로 관리하는 공연 탐색 모바일 웹앱
     </td>
   </tr>
   <tr>
@@ -81,7 +82,7 @@
       <b>담당</b> · 기획 · 디자인 · 프론트 리드 · 풀스택 개발
     </td>
     <td align="center">
-      <!-- showmoa: 담당 -->
+      <b>담당</b> · 디자인 · 프론트엔드 · 찜·공휴일 API
     </td>
   </tr>
   <tr>
@@ -95,7 +96,14 @@
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
     <td align="center">
-      <!-- showmoa: 기술 스택 배지 -->
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -107,7 +115,8 @@
       <!-- <a href="포트폴리오 주소">포트폴리오 ↗</a> -->
     </td>
     <td align="center">
-      <!-- showmoa: 링크 -->
+      <a href="https://github.com/JUNHORANG/showmoa">GitHub ↗</a>
+      <!-- 서비스·Figma 링크 자리: 주소가 생기면 위 줄 끝에 " ·" 를 붙이고 추가 -->
     </td>
   </tr>
 </table>
