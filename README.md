@@ -64,7 +64,7 @@
       <a href="https://github.com/likelion-backendschool-9th/REMAKE"><img src="./assets/remake-og.jpg" width="100%" alt="REMAKE 대표 이미지" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/JUNHORANG/showmoa"><img src="./assets/showmoa-og.jpg" width="100%" alt="show moa 대표 이미지" /></a>
+      <a href="https://github.com/dawn-guys/showmoa-frontend"><img src="./assets/showmoa-og.jpg" width="100%" alt="show moa 대표 이미지" /></a>
     </td>
   </tr>
   <tr>
@@ -73,7 +73,7 @@
       AI 레시피·식단표로 식재료 낭비를 줄이는 냉장고 관리 서비스
     </td>
     <td align="center">
-      <b><a href="https://github.com/JUNHORANG/showmoa">show moa · 쇼모아</a></b><br />
+      <b><a href="https://github.com/dawn-guys/showmoa-frontend">show moa · 쇼모아</a></b><br />
       공연 정보를 한 곳에 모아 관리하는 공연 탐색 서비스
     </td>
   </tr>
@@ -115,7 +115,7 @@
       <!-- <a href="포트폴리오 주소">포트폴리오 ↗</a> -->
     </td>
     <td align="center">
-      <a href="https://github.com/JUNHORANG/showmoa">GitHub ↗</a> ·
+      <a href="https://github.com/dawn-guys/showmoa-frontend">GitHub ↗</a> ·
       <a href="https://showmoa.vercel.app">서비스 ↗</a> ·
       <a href="https://www.figma.com/design/m07afG5XMrkI8CG18XoSXC/show-moa">Figma ↗</a>
     </td>
